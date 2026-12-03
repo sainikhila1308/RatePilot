@@ -1,0 +1,1 @@
+RatePilot representative hotel and destination photography is stored locally in this folder for reliable loading. Images were downloaded from Unsplash's image CDN and resized for this demo. They are used under the Unsplash License: https://unsplash.com/license. Images illustrate fictional properties and do not depict or endorse actual RatePilot listings.
