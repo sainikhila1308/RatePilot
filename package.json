@@ -1,0 +1,42 @@
+{
+  "name": "ratepilot",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently -k \"npm:dev:backend\" \"npm:dev:frontend\"",
+    "dev:frontend": "vite frontend --config frontend/vite.config.ts --host 0.0.0.0",
+    "dev:backend": "tsx watch backend/src/index.ts",
+    "worker": "tsx backend/src/worker.ts",
+    "build": "npm run typecheck && vite build frontend --config frontend/vite.config.ts",
+    "test": "vitest run --config frontend/vite.config.ts",
+    "preview": "vite preview --config frontend/vite.config.ts --host 0.0.0.0",
+    "test:assessment": "node backend/scripts/assessment-smoke.mjs",
+    "typecheck": "tsc -p frontend/tsconfig.json && tsc -p backend/tsconfig.json"
+  },
+  "dependencies": {
+    "@temporalio/client": "^1.13.2",
+    "@temporalio/worker": "^1.13.2",
+    "@temporalio/workflow": "^1.13.2",
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "lucide-react": "^0.468.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@temporalio/testing": "^1.13.2",
+    "@types/cors": "^2.8.17",
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.10.5",
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "@vitejs/plugin-react": "^4.3.4",
+    "concurrently": "^9.1.2",
+    "tsx": "^4.19.2",
+    "typescript": "~5.7.2",
+    "vite": "^6.0.7",
+    "vitest": "^2.1.8"
+  }
+}

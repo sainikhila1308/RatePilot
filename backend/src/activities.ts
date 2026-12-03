@@ -1,0 +1,4 @@
+import {Context} from '@temporalio/activity';import type{SearchInput,Offer,SupplierResult}from'./workflows';
+const endpoint=process.env.SUPPLIER_BASE_URL??`http://localhost:${process.env.PORT??3002}`;
+async function fetchSupplier(input:SearchInput,s:'A'|'B'):Promise<SupplierResult>{const started=Date.now();const response=await fetch(`${endpoint}/supplier${s}/hotels`,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({city:input.city,scenario:input.scenario,workflowId:input.workflowId}),signal:Context.current().cancellationSignal});if(!response.ok)throw new Error(`Supplier ${s} returned ${response.status}`);const body=await response.json() as {offers:Offer[];attempts:number};Context.current().heartbeat({supplier:s});return {...body,durationMs:Date.now()-started}}
+export const supplierA=(i:SearchInput)=>fetchSupplier(i,'A');export const supplierB=(i:SearchInput)=>fetchSupplier(i,'B');

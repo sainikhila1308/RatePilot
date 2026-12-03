@@ -1,0 +1,2622 @@
+[
+  {
+    "hotelId": "goa-01",
+    "name": "Calmwater Cove",
+    "city": "Goa",
+    "neighborhood": "Candolim",
+    "category": "Budget stay",
+    "stars": 3,
+    "guestRating": 4.2,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast"
+    ],
+    "photoPath": "/images/stay-15.jpg",
+    "photoAlt": "Representative budget stay photograph in Goa",
+    "a": 4200,
+    "b": 4450
+  },
+  {
+    "hotelId": "goa-02",
+    "name": "Palm & Tide",
+    "city": "Goa",
+    "neighborhood": "Candolim East",
+    "category": "Boutique hotel",
+    "stars": 4,
+    "guestRating": 4.3,
+    "amenities": [
+      "Wi-Fi",
+      "Pool"
+    ],
+    "photoPath": "/images/stay-16.jpg",
+    "photoAlt": "Representative boutique hotel photograph in Goa",
+    "a": 7150,
+    "b": 7470
+  },
+  {
+    "hotelId": "goa-03",
+    "name": "Mango House",
+    "city": "Goa",
+    "neighborhood": "Candolim Central",
+    "category": "Business hotel",
+    "stars": 5,
+    "guestRating": 4.4,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast",
+      "Pool"
+    ],
+    "photoPath": "/images/stay-17.jpg",
+    "photoAlt": "Representative business hotel photograph in Goa",
+    "a": 10100,
+    "b": 10490
+  },
+  {
+    "hotelId": "goa-04",
+    "name": "Azure Bay",
+    "city": "Goa",
+    "neighborhood": "Candolim",
+    "category": "Beach resort",
+    "stars": 3,
+    "guestRating": 4.5,
+    "amenities": [
+      "Wi-Fi",
+      "Workspace"
+    ],
+    "photoPath": "/images/stay-15.jpg",
+    "photoAlt": "Representative beach resort photograph in Goa",
+    "a": 13050,
+    "b": 11410
+  },
+  {
+    "hotelId": "goa-05",
+    "name": "Coconut Grove",
+    "city": "Goa",
+    "neighborhood": "Candolim Heights",
+    "category": "Luxury resort",
+    "stars": 4,
+    "guestRating": 4.6,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast",
+      "Garden"
+    ],
+    "photoPath": "/images/stay-16.jpg",
+    "photoAlt": "Representative luxury resort photograph in Goa",
+    "a": 14600,
+    "b": 14430
+  },
+  {
+    "hotelId": "goa-06",
+    "name": "Solara Sands",
+    "city": "Goa",
+    "neighborhood": "Candolim North",
+    "category": "Budget stay",
+    "stars": 5,
+    "guestRating": 4.7,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast",
+      "Beach access"
+    ],
+    "photoPath": "/images/stay-17.jpg",
+    "photoAlt": "Representative budget stay photograph in Goa",
+    "a": 5450,
+    "b": 5350
+  },
+  {
+    "hotelId": "goa-07",
+    "name": "Saltwind Retreat",
+    "city": "Goa",
+    "neighborhood": "Candolim",
+    "category": "Boutique hotel",
+    "stars": 3,
+    "guestRating": 4.8,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast"
+    ],
+    "photoPath": "/images/stay-15.jpg",
+    "photoAlt": "Representative boutique hotel photograph in Goa",
+    "a": 8400,
+    "b": 8370
+  },
+  {
+    "hotelId": "goa-08",
+    "name": "Indigo Shore",
+    "city": "Goa",
+    "neighborhood": "Candolim Central",
+    "category": "Business hotel",
+    "stars": 4,
+    "guestRating": 4.2,
+    "amenities": [
+      "Wi-Fi",
+      "Pool"
+    ],
+    "photoPath": "/images/stay-16.jpg",
+    "photoAlt": "Representative business hotel photograph in Goa",
+    "a": 11350,
+    "b": 11390
+  },
+  {
+    "hotelId": "goa-09",
+    "name": "Casa Palmera",
+    "city": "Goa",
+    "neighborhood": "Candolim Gardens",
+    "category": "Beach resort",
+    "stars": 5,
+    "guestRating": 4.3,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast",
+      "Pool"
+    ],
+    "photoPath": "/images/stay-17.jpg",
+    "photoAlt": "Representative beach resort photograph in Goa",
+    "a": 12900,
+    "b": 12310
+  },
+  {
+    "hotelId": "goa-10",
+    "name": "Tide & Timber",
+    "city": "Goa",
+    "neighborhood": "Candolim",
+    "category": "Luxury resort",
+    "stars": 3,
+    "guestRating": 4.4,
+    "amenities": [
+      "Wi-Fi",
+      "Workspace"
+    ],
+    "photoPath": "/images/stay-15.jpg",
+    "photoAlt": "Representative luxury resort photograph in Goa",
+    "a": 15850,
+    "b": 15330
+  },
+  {
+    "hotelId": "goa-11",
+    "name": "The Cove House",
+    "city": "Goa",
+    "neighborhood": "Candolim North",
+    "category": "Budget stay",
+    "stars": 4,
+    "guestRating": 4.5,
+    "amenities": [
+      "Wi-Fi",
+      "Mountain view",
+      "Breakfast"
+    ],
+    "photoPath": "/images/stay-16.jpg",
+    "photoAlt": "Representative budget stay photograph in Goa",
+    "a": 6700,
+    "b": 6250
+  },
+  {
+    "hotelId": "goa-12",
+    "name": "Mar? Verde",
+    "city": "Goa",
+    "neighborhood": "Candolim East",
+    "category": "Boutique hotel",
+    "stars": 5,
+    "guestRating": 4.6,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast",
+      "Beach access"
+    ],
+    "photoPath": "/images/stay-17.jpg",
+    "photoAlt": "Representative boutique hotel photograph in Goa",
+    "a": 9650,
+    "b": 9270
+  },
+  {
+    "hotelId": "goa-13",
+    "name": "Saffron Dune",
+    "city": "Goa",
+    "neighborhood": "Candolim",
+    "category": "Business hotel",
+    "stars": 3,
+    "guestRating": 4.7,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast"
+    ],
+    "photoPath": "/images/stay-15.jpg",
+    "photoAlt": "Representative business hotel photograph in Goa",
+    "a": 11200,
+    "b": 12290
+  },
+  {
+    "hotelId": "goa-14",
+    "name": "Sundowner Villa",
+    "city": "Goa",
+    "neighborhood": "Candolim Gardens",
+    "category": "Beach resort",
+    "stars": 4,
+    "guestRating": 4.8,
+    "amenities": [
+      "Wi-Fi",
+      "Pool"
+    ],
+    "photoPath": "/images/stay-16.jpg",
+    "photoAlt": "Representative beach resort photograph in Goa",
+    "a": 14150,
+    "b": 13210
+  },
+  {
+    "hotelId": "goa-15",
+    "name": "Sea Fig Stay",
+    "city": "Goa",
+    "neighborhood": "Candolim Heights",
+    "category": "Luxury resort",
+    "stars": 5,
+    "guestRating": 4.2,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast",
+      "Pool"
+    ],
+    "photoPath": "/images/stay-17.jpg",
+    "photoAlt": "Representative luxury resort photograph in Goa",
+    "a": 17100,
+    "b": 16230
+  },
+  {
+    "hotelId": "mumbai-01",
+    "name": "The Sea Glass",
+    "city": "Mumbai",
+    "neighborhood": "Bandra West",
+    "category": "Budget stay",
+    "stars": 3,
+    "guestRating": 4.2,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast"
+    ],
+    "photoPath": "/images/stay-01.jpg",
+    "photoAlt": "Representative budget stay photograph in Mumbai",
+    "a": 4200,
+    "b": 4450
+  },
+  {
+    "hotelId": "mumbai-02",
+    "name": "Harbour House",
+    "city": "Mumbai",
+    "neighborhood": "Bandra West East",
+    "category": "Boutique hotel",
+    "stars": 4,
+    "guestRating": 4.3,
+    "amenities": [
+      "Wi-Fi",
+      "Pool"
+    ],
+    "photoPath": "/images/stay-04.jpg",
+    "photoAlt": "Representative boutique hotel photograph in Mumbai",
+    "a": 7150,
+    "b": 7470
+  },
+  {
+    "hotelId": "mumbai-03",
+    "name": "The Colaba Edit",
+    "city": "Mumbai",
+    "neighborhood": "Bandra West Central",
+    "category": "Business hotel",
+    "stars": 5,
+    "guestRating": 4.4,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast",
+      "Pool"
+    ],
+    "photoPath": "/images/stay-09.jpg",
+    "photoAlt": "Representative business hotel photograph in Mumbai",
+    "a": 10100,
+    "b": 10490
+  },
+  {
+    "hotelId": "mumbai-04",
+    "name": "Marine Suite",
+    "city": "Mumbai",
+    "neighborhood": "Bandra West",
+    "category": "Business hotel",
+    "stars": 3,
+    "guestRating": 4.5,
+    "amenities": [
+      "Wi-Fi",
+      "Workspace"
+    ],
+    "photoPath": "/images/stay-01.jpg",
+    "photoAlt": "Representative business hotel photograph in Mumbai",
+    "a": 13050,
+    "b": 11410
+  },
+  {
+    "hotelId": "mumbai-05",
+    "name": "Bandra Atelier",
+    "city": "Mumbai",
+    "neighborhood": "Bandra West Heights",
+    "category": "Luxury resort",
+    "stars": 4,
+    "guestRating": 4.6,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast",
+      "Garden"
+    ],
+    "photoPath": "/images/stay-04.jpg",
+    "photoAlt": "Representative luxury resort photograph in Mumbai",
+    "a": 14600,
+    "b": 14430
+  },
+  {
+    "hotelId": "mumbai-06",
+    "name": "Cobalt Residency",
+    "city": "Mumbai",
+    "neighborhood": "Bandra West North",
+    "category": "Budget stay",
+    "stars": 5,
+    "guestRating": 4.7,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast",
+      "Beach access"
+    ],
+    "photoPath": "/images/stay-09.jpg",
+    "photoAlt": "Representative budget stay photograph in Mumbai",
+    "a": 5450,
+    "b": 5350
+  },
+  {
+    "hotelId": "mumbai-07",
+    "name": "Palm Court",
+    "city": "Mumbai",
+    "neighborhood": "Bandra West",
+    "category": "Boutique hotel",
+    "stars": 3,
+    "guestRating": 4.8,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast"
+    ],
+    "photoPath": "/images/stay-01.jpg",
+    "photoAlt": "Representative boutique hotel photograph in Mumbai",
+    "a": 8400,
+    "b": 8370
+  },
+  {
+    "hotelId": "mumbai-08",
+    "name": "The Regent Lane",
+    "city": "Mumbai",
+    "neighborhood": "Bandra West Central",
+    "category": "Business hotel",
+    "stars": 4,
+    "guestRating": 4.2,
+    "amenities": [
+      "Wi-Fi",
+      "Pool"
+    ],
+    "photoPath": "/images/stay-04.jpg",
+    "photoAlt": "Representative business hotel photograph in Mumbai",
+    "a": 11350,
+    "b": 11390
+  },
+  {
+    "hotelId": "mumbai-09",
+    "name": "Citylight Hotel",
+    "city": "Mumbai",
+    "neighborhood": "Bandra West Gardens",
+    "category": "Business hotel",
+    "stars": 5,
+    "guestRating": 4.3,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast",
+      "Pool"
+    ],
+    "photoPath": "/images/stay-09.jpg",
+    "photoAlt": "Representative business hotel photograph in Mumbai",
+    "a": 12900,
+    "b": 12310
+  },
+  {
+    "hotelId": "mumbai-10",
+    "name": "Harbor & Hill",
+    "city": "Mumbai",
+    "neighborhood": "Bandra West",
+    "category": "Luxury resort",
+    "stars": 3,
+    "guestRating": 4.4,
+    "amenities": [
+      "Wi-Fi",
+      "Workspace"
+    ],
+    "photoPath": "/images/stay-01.jpg",
+    "photoAlt": "Representative luxury resort photograph in Mumbai",
+    "a": 15850,
+    "b": 15330
+  },
+  {
+    "hotelId": "mumbai-11",
+    "name": "The Veranda",
+    "city": "Mumbai",
+    "neighborhood": "Bandra West North",
+    "category": "Budget stay",
+    "stars": 4,
+    "guestRating": 4.5,
+    "amenities": [
+      "Wi-Fi",
+      "Mountain view",
+      "Breakfast"
+    ],
+    "photoPath": "/images/stay-04.jpg",
+    "photoAlt": "Representative budget stay photograph in Mumbai",
+    "a": 6700,
+    "b": 6250
+  },
+  {
+    "hotelId": "mumbai-12",
+    "name": "West End House",
+    "city": "Mumbai",
+    "neighborhood": "Bandra West East",
+    "category": "Boutique hotel",
+    "stars": 5,
+    "guestRating": 4.6,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast",
+      "Beach access"
+    ],
+    "photoPath": "/images/stay-09.jpg",
+    "photoAlt": "Representative boutique hotel photograph in Mumbai",
+    "a": 9650,
+    "b": 9270
+  },
+  {
+    "hotelId": "mumbai-13",
+    "name": "Bayline Suites",
+    "city": "Mumbai",
+    "neighborhood": "Bandra West",
+    "category": "Business hotel",
+    "stars": 3,
+    "guestRating": 4.7,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast"
+    ],
+    "photoPath": "/images/stay-01.jpg",
+    "photoAlt": "Representative business hotel photograph in Mumbai",
+    "a": 11200,
+    "b": 12290
+  },
+  {
+    "hotelId": "mumbai-14",
+    "name": "Crescent Stay",
+    "city": "Mumbai",
+    "neighborhood": "Bandra West Gardens",
+    "category": "Business hotel",
+    "stars": 4,
+    "guestRating": 4.8,
+    "amenities": [
+      "Wi-Fi",
+      "Pool"
+    ],
+    "photoPath": "/images/stay-04.jpg",
+    "photoAlt": "Representative business hotel photograph in Mumbai",
+    "a": 14150,
+    "b": 13210
+  },
+  {
+    "hotelId": "mumbai-15",
+    "name": "The Bombay Room",
+    "city": "Mumbai",
+    "neighborhood": "Bandra West Heights",
+    "category": "Luxury resort",
+    "stars": 5,
+    "guestRating": 4.2,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast",
+      "Pool"
+    ],
+    "photoPath": "/images/stay-09.jpg",
+    "photoAlt": "Representative luxury resort photograph in Mumbai",
+    "a": 17100,
+    "b": 16230
+  },
+  {
+    "hotelId": "shillong-01",
+    "name": "Cloudline Retreat",
+    "city": "Shillong",
+    "neighborhood": "Laitumkhrah",
+    "category": "Budget stay",
+    "stars": 3,
+    "guestRating": 4.2,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast"
+    ],
+    "photoPath": "/images/stay-16.jpg",
+    "photoAlt": "Representative budget stay photograph in Shillong",
+    "a": 4200,
+    "b": 4450
+  },
+  {
+    "hotelId": "shillong-02",
+    "name": "Pine & Peak",
+    "city": "Shillong",
+    "neighborhood": "Laitumkhrah East",
+    "category": "Boutique hotel",
+    "stars": 4,
+    "guestRating": 4.3,
+    "amenities": [
+      "Wi-Fi",
+      "Pool"
+    ],
+    "photoPath": "/images/stay-17.jpg",
+    "photoAlt": "Representative boutique hotel photograph in Shillong",
+    "a": 7150,
+    "b": 7470
+  },
+  {
+    "hotelId": "shillong-03",
+    "name": "The Fern Window",
+    "city": "Shillong",
+    "neighborhood": "Laitumkhrah Central",
+    "category": "Business hotel",
+    "stars": 5,
+    "guestRating": 4.4,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast",
+      "Pool"
+    ],
+    "photoPath": "/images/stay-10.jpg",
+    "photoAlt": "Representative business hotel photograph in Shillong",
+    "a": 10100,
+    "b": 10490
+  },
+  {
+    "hotelId": "shillong-04",
+    "name": "Monsoon Ridge",
+    "city": "Shillong",
+    "neighborhood": "Laitumkhrah",
+    "category": "Mountain retreat",
+    "stars": 3,
+    "guestRating": 4.5,
+    "amenities": [
+      "Wi-Fi",
+      "Workspace"
+    ],
+    "photoPath": "/images/stay-16.jpg",
+    "photoAlt": "Representative mountain retreat photograph in Shillong",
+    "a": 13050,
+    "b": 11410
+  },
+  {
+    "hotelId": "shillong-05",
+    "name": "Mistwood House",
+    "city": "Shillong",
+    "neighborhood": "Laitumkhrah Heights",
+    "category": "Luxury resort",
+    "stars": 4,
+    "guestRating": 4.6,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast",
+      "Garden"
+    ],
+    "photoPath": "/images/stay-17.jpg",
+    "photoAlt": "Representative luxury resort photograph in Shillong",
+    "a": 14600,
+    "b": 14430
+  },
+  {
+    "hotelId": "shillong-06",
+    "name": "Blue Pine Lodge",
+    "city": "Shillong",
+    "neighborhood": "Laitumkhrah North",
+    "category": "Budget stay",
+    "stars": 5,
+    "guestRating": 4.7,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast",
+      "Beach access"
+    ],
+    "photoPath": "/images/stay-10.jpg",
+    "photoAlt": "Representative budget stay photograph in Shillong",
+    "a": 5450,
+    "b": 5350
+  },
+  {
+    "hotelId": "shillong-07",
+    "name": "Hillside Haven",
+    "city": "Shillong",
+    "neighborhood": "Laitumkhrah",
+    "category": "Boutique hotel",
+    "stars": 3,
+    "guestRating": 4.8,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast"
+    ],
+    "photoPath": "/images/stay-16.jpg",
+    "photoAlt": "Representative boutique hotel photograph in Shillong",
+    "a": 8400,
+    "b": 8370
+  },
+  {
+    "hotelId": "shillong-08",
+    "name": "Cloudberry Inn",
+    "city": "Shillong",
+    "neighborhood": "Laitumkhrah Central",
+    "category": "Business hotel",
+    "stars": 4,
+    "guestRating": 4.2,
+    "amenities": [
+      "Wi-Fi",
+      "Pool"
+    ],
+    "photoPath": "/images/stay-17.jpg",
+    "photoAlt": "Representative business hotel photograph in Shillong",
+    "a": 11350,
+    "b": 11390
+  },
+  {
+    "hotelId": "shillong-09",
+    "name": "The Shillong Edit",
+    "city": "Shillong",
+    "neighborhood": "Laitumkhrah Gardens",
+    "category": "Mountain retreat",
+    "stars": 5,
+    "guestRating": 4.3,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast",
+      "Pool"
+    ],
+    "photoPath": "/images/stay-10.jpg",
+    "photoAlt": "Representative mountain retreat photograph in Shillong",
+    "a": 12900,
+    "b": 12310
+  },
+  {
+    "hotelId": "shillong-10",
+    "name": "Orchid View",
+    "city": "Shillong",
+    "neighborhood": "Laitumkhrah",
+    "category": "Luxury resort",
+    "stars": 3,
+    "guestRating": 4.4,
+    "amenities": [
+      "Wi-Fi",
+      "Workspace"
+    ],
+    "photoPath": "/images/stay-16.jpg",
+    "photoAlt": "Representative luxury resort photograph in Shillong",
+    "a": 15850,
+    "b": 15330
+  },
+  {
+    "hotelId": "shillong-11",
+    "name": "Mawphlang Stay",
+    "city": "Shillong",
+    "neighborhood": "Laitumkhrah North",
+    "category": "Budget stay",
+    "stars": 4,
+    "guestRating": 4.5,
+    "amenities": [
+      "Wi-Fi",
+      "Mountain view",
+      "Breakfast"
+    ],
+    "photoPath": "/images/stay-17.jpg",
+    "photoAlt": "Representative budget stay photograph in Shillong",
+    "a": 6700,
+    "b": 6250
+  },
+  {
+    "hotelId": "shillong-12",
+    "name": "Cedar & Cloud",
+    "city": "Shillong",
+    "neighborhood": "Laitumkhrah East",
+    "category": "Boutique hotel",
+    "stars": 5,
+    "guestRating": 4.6,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast",
+      "Beach access"
+    ],
+    "photoPath": "/images/stay-10.jpg",
+    "photoAlt": "Representative boutique hotel photograph in Shillong",
+    "a": 9650,
+    "b": 9270
+  },
+  {
+    "hotelId": "shillong-13",
+    "name": "Rain Song Lodge",
+    "city": "Shillong",
+    "neighborhood": "Laitumkhrah",
+    "category": "Business hotel",
+    "stars": 3,
+    "guestRating": 4.7,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast"
+    ],
+    "photoPath": "/images/stay-16.jpg",
+    "photoAlt": "Representative business hotel photograph in Shillong",
+    "a": 11200,
+    "b": 12290
+  },
+  {
+    "hotelId": "shillong-14",
+    "name": "Eastwind House",
+    "city": "Shillong",
+    "neighborhood": "Laitumkhrah Gardens",
+    "category": "Mountain retreat",
+    "stars": 4,
+    "guestRating": 4.8,
+    "amenities": [
+      "Wi-Fi",
+      "Pool"
+    ],
+    "photoPath": "/images/stay-17.jpg",
+    "photoAlt": "Representative mountain retreat photograph in Shillong",
+    "a": 14150,
+    "b": 13210
+  },
+  {
+    "hotelId": "shillong-15",
+    "name": "Meghalaya Nook",
+    "city": "Shillong",
+    "neighborhood": "Laitumkhrah Heights",
+    "category": "Luxury resort",
+    "stars": 5,
+    "guestRating": 4.2,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast",
+      "Pool"
+    ],
+    "photoPath": "/images/stay-10.jpg",
+    "photoAlt": "Representative luxury resort photograph in Shillong",
+    "a": 17100,
+    "b": 16230
+  },
+  {
+    "hotelId": "jaipur-01",
+    "name": "Haveli Amber",
+    "city": "Jaipur",
+    "neighborhood": "Civil Lines",
+    "category": "Budget stay",
+    "stars": 3,
+    "guestRating": 4.2,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast"
+    ],
+    "photoPath": "/images/stay-18.jpg",
+    "photoAlt": "Representative budget stay photograph in Jaipur",
+    "a": 4200,
+    "b": 4450
+  },
+  {
+    "hotelId": "jaipur-02",
+    "name": "Gulabi Courtyard",
+    "city": "Jaipur",
+    "neighborhood": "Civil Lines East",
+    "category": "Boutique hotel",
+    "stars": 4,
+    "guestRating": 4.3,
+    "amenities": [
+      "Wi-Fi",
+      "Pool"
+    ],
+    "photoPath": "/images/stay-19.jpg",
+    "photoAlt": "Representative boutique hotel photograph in Jaipur",
+    "a": 7150,
+    "b": 7470
+  },
+  {
+    "hotelId": "jaipur-03",
+    "name": "The Painted Arch",
+    "city": "Jaipur",
+    "neighborhood": "Civil Lines Central",
+    "category": "Business hotel",
+    "stars": 5,
+    "guestRating": 4.4,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast",
+      "Pool"
+    ],
+    "photoPath": "/images/stay-05.jpg",
+    "photoAlt": "Representative business hotel photograph in Jaipur",
+    "a": 10100,
+    "b": 10490
+  },
+  {
+    "hotelId": "jaipur-04",
+    "name": "Kesari Mahal",
+    "city": "Jaipur",
+    "neighborhood": "Civil Lines",
+    "category": "Heritage stay",
+    "stars": 3,
+    "guestRating": 4.5,
+    "amenities": [
+      "Wi-Fi",
+      "Workspace"
+    ],
+    "photoPath": "/images/stay-18.jpg",
+    "photoAlt": "Representative heritage stay photograph in Jaipur",
+    "a": 13050,
+    "b": 11410
+  },
+  {
+    "hotelId": "jaipur-05",
+    "name": "Pink City House",
+    "city": "Jaipur",
+    "neighborhood": "Civil Lines Heights",
+    "category": "Luxury resort",
+    "stars": 4,
+    "guestRating": 4.6,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast",
+      "Garden"
+    ],
+    "photoPath": "/images/stay-19.jpg",
+    "photoAlt": "Representative luxury resort photograph in Jaipur",
+    "a": 14600,
+    "b": 14430
+  },
+  {
+    "hotelId": "jaipur-06",
+    "name": "Moti Bagh Haveli",
+    "city": "Jaipur",
+    "neighborhood": "Civil Lines North",
+    "category": "Budget stay",
+    "stars": 5,
+    "guestRating": 4.7,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast",
+      "Beach access"
+    ],
+    "photoPath": "/images/stay-05.jpg",
+    "photoAlt": "Representative budget stay photograph in Jaipur",
+    "a": 5450,
+    "b": 5350
+  },
+  {
+    "hotelId": "jaipur-07",
+    "name": "The Jharokha",
+    "city": "Jaipur",
+    "neighborhood": "Civil Lines",
+    "category": "Boutique hotel",
+    "stars": 3,
+    "guestRating": 4.8,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast"
+    ],
+    "photoPath": "/images/stay-18.jpg",
+    "photoAlt": "Representative boutique hotel photograph in Jaipur",
+    "a": 8400,
+    "b": 8370
+  },
+  {
+    "hotelId": "jaipur-08",
+    "name": "Rajputana Rooms",
+    "city": "Jaipur",
+    "neighborhood": "Civil Lines Central",
+    "category": "Business hotel",
+    "stars": 4,
+    "guestRating": 4.2,
+    "amenities": [
+      "Wi-Fi",
+      "Pool"
+    ],
+    "photoPath": "/images/stay-19.jpg",
+    "photoAlt": "Representative business hotel photograph in Jaipur",
+    "a": 11350,
+    "b": 11390
+  },
+  {
+    "hotelId": "jaipur-09",
+    "name": "Maharani Courtyard",
+    "city": "Jaipur",
+    "neighborhood": "Civil Lines Gardens",
+    "category": "Heritage stay",
+    "stars": 5,
+    "guestRating": 4.3,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast",
+      "Pool"
+    ],
+    "photoPath": "/images/stay-05.jpg",
+    "photoAlt": "Representative heritage stay photograph in Jaipur",
+    "a": 12900,
+    "b": 12310
+  },
+  {
+    "hotelId": "jaipur-10",
+    "name": "Amberlight Stay",
+    "city": "Jaipur",
+    "neighborhood": "Civil Lines",
+    "category": "Luxury resort",
+    "stars": 3,
+    "guestRating": 4.4,
+    "amenities": [
+      "Wi-Fi",
+      "Workspace"
+    ],
+    "photoPath": "/images/stay-18.jpg",
+    "photoAlt": "Representative luxury resort photograph in Jaipur",
+    "a": 15850,
+    "b": 15330
+  },
+  {
+    "hotelId": "jaipur-11",
+    "name": "The Baori House",
+    "city": "Jaipur",
+    "neighborhood": "Civil Lines North",
+    "category": "Budget stay",
+    "stars": 4,
+    "guestRating": 4.5,
+    "amenities": [
+      "Wi-Fi",
+      "Mountain view",
+      "Breakfast"
+    ],
+    "photoPath": "/images/stay-19.jpg",
+    "photoAlt": "Representative budget stay photograph in Jaipur",
+    "a": 6700,
+    "b": 6250
+  },
+  {
+    "hotelId": "jaipur-12",
+    "name": "Chand Palace",
+    "city": "Jaipur",
+    "neighborhood": "Civil Lines East",
+    "category": "Boutique hotel",
+    "stars": 5,
+    "guestRating": 4.6,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast",
+      "Beach access"
+    ],
+    "photoPath": "/images/stay-05.jpg",
+    "photoAlt": "Representative boutique hotel photograph in Jaipur",
+    "a": 9650,
+    "b": 9270
+  },
+  {
+    "hotelId": "jaipur-13",
+    "name": "Jaipur Atelier",
+    "city": "Jaipur",
+    "neighborhood": "Civil Lines",
+    "category": "Business hotel",
+    "stars": 3,
+    "guestRating": 4.7,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast"
+    ],
+    "photoPath": "/images/stay-18.jpg",
+    "photoAlt": "Representative business hotel photograph in Jaipur",
+    "a": 11200,
+    "b": 12290
+  },
+  {
+    "hotelId": "jaipur-14",
+    "name": "The Peacock Gate",
+    "city": "Jaipur",
+    "neighborhood": "Civil Lines Gardens",
+    "category": "Heritage stay",
+    "stars": 4,
+    "guestRating": 4.8,
+    "amenities": [
+      "Wi-Fi",
+      "Pool"
+    ],
+    "photoPath": "/images/stay-19.jpg",
+    "photoAlt": "Representative heritage stay photograph in Jaipur",
+    "a": 14150,
+    "b": 13210
+  },
+  {
+    "hotelId": "jaipur-15",
+    "name": "Marigold Haveli",
+    "city": "Jaipur",
+    "neighborhood": "Civil Lines Heights",
+    "category": "Luxury resort",
+    "stars": 5,
+    "guestRating": 4.2,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast",
+      "Pool"
+    ],
+    "photoPath": "/images/stay-05.jpg",
+    "photoAlt": "Representative luxury resort photograph in Jaipur",
+    "a": 17100,
+    "b": 16230
+  },
+  {
+    "hotelId": "bengaluru-01",
+    "name": "The Banyan House",
+    "city": "Bengaluru",
+    "neighborhood": "Indiranagar",
+    "category": "Budget stay",
+    "stars": 3,
+    "guestRating": 4.2,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast"
+    ],
+    "photoPath": "/images/stay-22.jpg",
+    "photoAlt": "Representative budget stay photograph in Bengaluru",
+    "a": 4200,
+    "b": 4450
+  },
+  {
+    "hotelId": "bengaluru-02",
+    "name": "Indigo District",
+    "city": "Bengaluru",
+    "neighborhood": "Indiranagar East",
+    "category": "Boutique hotel",
+    "stars": 4,
+    "guestRating": 4.3,
+    "amenities": [
+      "Wi-Fi",
+      "Pool"
+    ],
+    "photoPath": "/images/stay-03.jpg",
+    "photoAlt": "Representative boutique hotel photograph in Bengaluru",
+    "a": 7150,
+    "b": 7470
+  },
+  {
+    "hotelId": "bengaluru-03",
+    "name": "Garden City Stay",
+    "city": "Bengaluru",
+    "neighborhood": "Indiranagar Central",
+    "category": "Business hotel",
+    "stars": 5,
+    "guestRating": 4.4,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast",
+      "Pool"
+    ],
+    "photoPath": "/images/stay-08.jpg",
+    "photoAlt": "Representative business hotel photograph in Bengaluru",
+    "a": 10100,
+    "b": 10490
+  },
+  {
+    "hotelId": "bengaluru-04",
+    "name": "The Filter House",
+    "city": "Bengaluru",
+    "neighborhood": "Indiranagar",
+    "category": "Boutique hotel",
+    "stars": 3,
+    "guestRating": 4.5,
+    "amenities": [
+      "Wi-Fi",
+      "Workspace"
+    ],
+    "photoPath": "/images/stay-22.jpg",
+    "photoAlt": "Representative boutique hotel photograph in Bengaluru",
+    "a": 13050,
+    "b": 11410
+  },
+  {
+    "hotelId": "bengaluru-05",
+    "name": "Copper Canopy",
+    "city": "Bengaluru",
+    "neighborhood": "Indiranagar Heights",
+    "category": "Luxury resort",
+    "stars": 4,
+    "guestRating": 4.6,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast",
+      "Garden"
+    ],
+    "photoPath": "/images/stay-03.jpg",
+    "photoAlt": "Representative luxury resort photograph in Bengaluru",
+    "a": 14600,
+    "b": 14430
+  },
+  {
+    "hotelId": "bengaluru-06",
+    "name": "Moss & Morning",
+    "city": "Bengaluru",
+    "neighborhood": "Indiranagar North",
+    "category": "Budget stay",
+    "stars": 5,
+    "guestRating": 4.7,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast",
+      "Beach access"
+    ],
+    "photoPath": "/images/stay-08.jpg",
+    "photoAlt": "Representative budget stay photograph in Bengaluru",
+    "a": 5450,
+    "b": 5350
+  },
+  {
+    "hotelId": "bengaluru-07",
+    "name": "Citrine Suites",
+    "city": "Bengaluru",
+    "neighborhood": "Indiranagar",
+    "category": "Boutique hotel",
+    "stars": 3,
+    "guestRating": 4.8,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast"
+    ],
+    "photoPath": "/images/stay-22.jpg",
+    "photoAlt": "Representative boutique hotel photograph in Bengaluru",
+    "a": 8400,
+    "b": 8370
+  },
+  {
+    "hotelId": "bengaluru-08",
+    "name": "The Lalbagh Edit",
+    "city": "Bengaluru",
+    "neighborhood": "Indiranagar Central",
+    "category": "Business hotel",
+    "stars": 4,
+    "guestRating": 4.2,
+    "amenities": [
+      "Wi-Fi",
+      "Pool"
+    ],
+    "photoPath": "/images/stay-03.jpg",
+    "photoAlt": "Representative business hotel photograph in Bengaluru",
+    "a": 11350,
+    "b": 11390
+  },
+  {
+    "hotelId": "bengaluru-09",
+    "name": "Urban Fern",
+    "city": "Bengaluru",
+    "neighborhood": "Indiranagar Gardens",
+    "category": "Boutique hotel",
+    "stars": 5,
+    "guestRating": 4.3,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast",
+      "Pool"
+    ],
+    "photoPath": "/images/stay-08.jpg",
+    "photoAlt": "Representative boutique hotel photograph in Bengaluru",
+    "a": 12900,
+    "b": 12310
+  },
+  {
+    "hotelId": "bengaluru-10",
+    "name": "Bengaluru House",
+    "city": "Bengaluru",
+    "neighborhood": "Indiranagar",
+    "category": "Luxury resort",
+    "stars": 3,
+    "guestRating": 4.4,
+    "amenities": [
+      "Wi-Fi",
+      "Workspace"
+    ],
+    "photoPath": "/images/stay-22.jpg",
+    "photoAlt": "Representative luxury resort photograph in Bengaluru",
+    "a": 15850,
+    "b": 15330
+  },
+  {
+    "hotelId": "bengaluru-11",
+    "name": "The Quiet Quarter",
+    "city": "Bengaluru",
+    "neighborhood": "Indiranagar North",
+    "category": "Budget stay",
+    "stars": 4,
+    "guestRating": 4.5,
+    "amenities": [
+      "Wi-Fi",
+      "Mountain view",
+      "Breakfast"
+    ],
+    "photoPath": "/images/stay-03.jpg",
+    "photoAlt": "Representative budget stay photograph in Bengaluru",
+    "a": 6700,
+    "b": 6250
+  },
+  {
+    "hotelId": "bengaluru-12",
+    "name": "Tamarind Works",
+    "city": "Bengaluru",
+    "neighborhood": "Indiranagar East",
+    "category": "Boutique hotel",
+    "stars": 5,
+    "guestRating": 4.6,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast",
+      "Beach access"
+    ],
+    "photoPath": "/images/stay-08.jpg",
+    "photoAlt": "Representative boutique hotel photograph in Bengaluru",
+    "a": 9650,
+    "b": 9270
+  },
+  {
+    "hotelId": "bengaluru-13",
+    "name": "Nandi Courtyard",
+    "city": "Bengaluru",
+    "neighborhood": "Indiranagar",
+    "category": "Business hotel",
+    "stars": 3,
+    "guestRating": 4.7,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast"
+    ],
+    "photoPath": "/images/stay-22.jpg",
+    "photoAlt": "Representative business hotel photograph in Bengaluru",
+    "a": 11200,
+    "b": 12290
+  },
+  {
+    "hotelId": "bengaluru-14",
+    "name": "The Grove Hotel",
+    "city": "Bengaluru",
+    "neighborhood": "Indiranagar Gardens",
+    "category": "Boutique hotel",
+    "stars": 4,
+    "guestRating": 4.8,
+    "amenities": [
+      "Wi-Fi",
+      "Pool"
+    ],
+    "photoPath": "/images/stay-03.jpg",
+    "photoAlt": "Representative boutique hotel photograph in Bengaluru",
+    "a": 14150,
+    "b": 13210
+  },
+  {
+    "hotelId": "bengaluru-15",
+    "name": "Violet Hour Stay",
+    "city": "Bengaluru",
+    "neighborhood": "Indiranagar Heights",
+    "category": "Luxury resort",
+    "stars": 5,
+    "guestRating": 4.2,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast",
+      "Pool"
+    ],
+    "photoPath": "/images/stay-08.jpg",
+    "photoAlt": "Representative luxury resort photograph in Bengaluru",
+    "a": 17100,
+    "b": 16230
+  },
+  {
+    "hotelId": "manali-01",
+    "name": "Cedar Nest",
+    "city": "Manali",
+    "neighborhood": "Old Manali",
+    "category": "Budget stay",
+    "stars": 3,
+    "guestRating": 4.2,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast"
+    ],
+    "photoPath": "/images/stay-16.jpg",
+    "photoAlt": "Representative budget stay photograph in Manali",
+    "a": 4200,
+    "b": 4450
+  },
+  {
+    "hotelId": "manali-02",
+    "name": "Snowline Lodge",
+    "city": "Manali",
+    "neighborhood": "Old Manali East",
+    "category": "Boutique hotel",
+    "stars": 4,
+    "guestRating": 4.3,
+    "amenities": [
+      "Wi-Fi",
+      "Pool"
+    ],
+    "photoPath": "/images/stay-17.jpg",
+    "photoAlt": "Representative boutique hotel photograph in Manali",
+    "a": 7150,
+    "b": 7470
+  },
+  {
+    "hotelId": "manali-03",
+    "name": "The Apple Orchard",
+    "city": "Manali",
+    "neighborhood": "Old Manali Central",
+    "category": "Business hotel",
+    "stars": 5,
+    "guestRating": 4.4,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast",
+      "Pool"
+    ],
+    "photoPath": "/images/stay-10.jpg",
+    "photoAlt": "Representative business hotel photograph in Manali",
+    "a": 10100,
+    "b": 10490
+  },
+  {
+    "hotelId": "manali-04",
+    "name": "Pinecone House",
+    "city": "Manali",
+    "neighborhood": "Old Manali",
+    "category": "Mountain retreat",
+    "stars": 3,
+    "guestRating": 4.5,
+    "amenities": [
+      "Wi-Fi",
+      "Workspace"
+    ],
+    "photoPath": "/images/stay-16.jpg",
+    "photoAlt": "Representative mountain retreat photograph in Manali",
+    "a": 13050,
+    "b": 11410
+  },
+  {
+    "hotelId": "manali-05",
+    "name": "Himalayan Hearth",
+    "city": "Manali",
+    "neighborhood": "Old Manali Heights",
+    "category": "Luxury resort",
+    "stars": 4,
+    "guestRating": 4.6,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast",
+      "Garden"
+    ],
+    "photoPath": "/images/stay-17.jpg",
+    "photoAlt": "Representative luxury resort photograph in Manali",
+    "a": 14600,
+    "b": 14430
+  },
+  {
+    "hotelId": "manali-06",
+    "name": "Valley & Vine",
+    "city": "Manali",
+    "neighborhood": "Old Manali North",
+    "category": "Budget stay",
+    "stars": 5,
+    "guestRating": 4.7,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast",
+      "Beach access"
+    ],
+    "photoPath": "/images/stay-10.jpg",
+    "photoAlt": "Representative budget stay photograph in Manali",
+    "a": 5450,
+    "b": 5350
+  },
+  {
+    "hotelId": "manali-07",
+    "name": "Juniper Ridge",
+    "city": "Manali",
+    "neighborhood": "Old Manali",
+    "category": "Boutique hotel",
+    "stars": 3,
+    "guestRating": 4.8,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast"
+    ],
+    "photoPath": "/images/stay-16.jpg",
+    "photoAlt": "Representative boutique hotel photograph in Manali",
+    "a": 8400,
+    "b": 8370
+  },
+  {
+    "hotelId": "manali-08",
+    "name": "White Peak Stay",
+    "city": "Manali",
+    "neighborhood": "Old Manali Central",
+    "category": "Business hotel",
+    "stars": 4,
+    "guestRating": 4.2,
+    "amenities": [
+      "Wi-Fi",
+      "Pool"
+    ],
+    "photoPath": "/images/stay-17.jpg",
+    "photoAlt": "Representative business hotel photograph in Manali",
+    "a": 11350,
+    "b": 11390
+  },
+  {
+    "hotelId": "manali-09",
+    "name": "Kullu View Lodge",
+    "city": "Manali",
+    "neighborhood": "Old Manali Gardens",
+    "category": "Mountain retreat",
+    "stars": 5,
+    "guestRating": 4.3,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast",
+      "Pool"
+    ],
+    "photoPath": "/images/stay-10.jpg",
+    "photoAlt": "Representative mountain retreat photograph in Manali",
+    "a": 12900,
+    "b": 12310
+  },
+  {
+    "hotelId": "manali-10",
+    "name": "The Woollen Room",
+    "city": "Manali",
+    "neighborhood": "Old Manali",
+    "category": "Luxury resort",
+    "stars": 3,
+    "guestRating": 4.4,
+    "amenities": [
+      "Wi-Fi",
+      "Workspace"
+    ],
+    "photoPath": "/images/stay-16.jpg",
+    "photoAlt": "Representative luxury resort photograph in Manali",
+    "a": 15850,
+    "b": 15330
+  },
+  {
+    "hotelId": "manali-11",
+    "name": "Meadowlight Inn",
+    "city": "Manali",
+    "neighborhood": "Old Manali North",
+    "category": "Budget stay",
+    "stars": 4,
+    "guestRating": 4.5,
+    "amenities": [
+      "Wi-Fi",
+      "Mountain view",
+      "Breakfast"
+    ],
+    "photoPath": "/images/stay-17.jpg",
+    "photoAlt": "Representative budget stay photograph in Manali",
+    "a": 6700,
+    "b": 6250
+  },
+  {
+    "hotelId": "manali-12",
+    "name": "Rohtang Retreat",
+    "city": "Manali",
+    "neighborhood": "Old Manali East",
+    "category": "Boutique hotel",
+    "stars": 5,
+    "guestRating": 4.6,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast",
+      "Beach access"
+    ],
+    "photoPath": "/images/stay-10.jpg",
+    "photoAlt": "Representative boutique hotel photograph in Manali",
+    "a": 9650,
+    "b": 9270
+  },
+  {
+    "hotelId": "manali-13",
+    "name": "Alpine Window",
+    "city": "Manali",
+    "neighborhood": "Old Manali",
+    "category": "Business hotel",
+    "stars": 3,
+    "guestRating": 4.7,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast"
+    ],
+    "photoPath": "/images/stay-16.jpg",
+    "photoAlt": "Representative business hotel photograph in Manali",
+    "a": 11200,
+    "b": 12290
+  },
+  {
+    "hotelId": "manali-14",
+    "name": "Saffron Summit",
+    "city": "Manali",
+    "neighborhood": "Old Manali Gardens",
+    "category": "Mountain retreat",
+    "stars": 4,
+    "guestRating": 4.8,
+    "amenities": [
+      "Wi-Fi",
+      "Pool"
+    ],
+    "photoPath": "/images/stay-17.jpg",
+    "photoAlt": "Representative mountain retreat photograph in Manali",
+    "a": 14150,
+    "b": 13210
+  },
+  {
+    "hotelId": "manali-15",
+    "name": "Riverstone Manali",
+    "city": "Manali",
+    "neighborhood": "Old Manali Heights",
+    "category": "Luxury resort",
+    "stars": 5,
+    "guestRating": 4.2,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast",
+      "Pool"
+    ],
+    "photoPath": "/images/stay-10.jpg",
+    "photoAlt": "Representative luxury resort photograph in Manali",
+    "a": 17100,
+    "b": 16230
+  },
+  {
+    "hotelId": "udaipur-01",
+    "name": "Lake Palace House",
+    "city": "Udaipur",
+    "neighborhood": "Old City",
+    "category": "Budget stay",
+    "stars": 3,
+    "guestRating": 4.2,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast"
+    ],
+    "photoPath": "/images/stay-02.jpg",
+    "photoAlt": "Representative budget stay photograph in Udaipur",
+    "a": 4200,
+    "b": 4450
+  },
+  {
+    "hotelId": "udaipur-02",
+    "name": "Pichola Pavilion",
+    "city": "Udaipur",
+    "neighborhood": "Old City East",
+    "category": "Boutique hotel",
+    "stars": 4,
+    "guestRating": 4.3,
+    "amenities": [
+      "Wi-Fi",
+      "Pool"
+    ],
+    "photoPath": "/images/stay-14.jpg",
+    "photoAlt": "Representative boutique hotel photograph in Udaipur",
+    "a": 7150,
+    "b": 7470
+  },
+  {
+    "hotelId": "udaipur-03",
+    "name": "The Marble Verandah",
+    "city": "Udaipur",
+    "neighborhood": "Old City Central",
+    "category": "Business hotel",
+    "stars": 5,
+    "guestRating": 4.4,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast",
+      "Pool"
+    ],
+    "photoPath": "/images/stay-08.jpg",
+    "photoAlt": "Representative business hotel photograph in Udaipur",
+    "a": 10100,
+    "b": 10490
+  },
+  {
+    "hotelId": "udaipur-04",
+    "name": "Mewar Courtyard",
+    "city": "Udaipur",
+    "neighborhood": "Old City",
+    "category": "Heritage stay",
+    "stars": 3,
+    "guestRating": 4.5,
+    "amenities": [
+      "Wi-Fi",
+      "Workspace"
+    ],
+    "photoPath": "/images/stay-02.jpg",
+    "photoAlt": "Representative heritage stay photograph in Udaipur",
+    "a": 13050,
+    "b": 11410
+  },
+  {
+    "hotelId": "udaipur-05",
+    "name": "Lotus Lake Stay",
+    "city": "Udaipur",
+    "neighborhood": "Old City Heights",
+    "category": "Luxury resort",
+    "stars": 4,
+    "guestRating": 4.6,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast",
+      "Garden"
+    ],
+    "photoPath": "/images/stay-14.jpg",
+    "photoAlt": "Representative luxury resort photograph in Udaipur",
+    "a": 14600,
+    "b": 14430
+  },
+  {
+    "hotelId": "udaipur-06",
+    "name": "Monsoon Palace Inn",
+    "city": "Udaipur",
+    "neighborhood": "Old City North",
+    "category": "Budget stay",
+    "stars": 5,
+    "guestRating": 4.7,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast",
+      "Beach access"
+    ],
+    "photoPath": "/images/stay-08.jpg",
+    "photoAlt": "Representative budget stay photograph in Udaipur",
+    "a": 5450,
+    "b": 5350
+  },
+  {
+    "hotelId": "udaipur-07",
+    "name": "The Ghat House",
+    "city": "Udaipur",
+    "neighborhood": "Old City",
+    "category": "Boutique hotel",
+    "stars": 3,
+    "guestRating": 4.8,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast"
+    ],
+    "photoPath": "/images/stay-02.jpg",
+    "photoAlt": "Representative boutique hotel photograph in Udaipur",
+    "a": 8400,
+    "b": 8370
+  },
+  {
+    "hotelId": "udaipur-08",
+    "name": "Sajjan Garden",
+    "city": "Udaipur",
+    "neighborhood": "Old City Central",
+    "category": "Business hotel",
+    "stars": 4,
+    "guestRating": 4.2,
+    "amenities": [
+      "Wi-Fi",
+      "Pool"
+    ],
+    "photoPath": "/images/stay-14.jpg",
+    "photoAlt": "Representative business hotel photograph in Udaipur",
+    "a": 11350,
+    "b": 11390
+  },
+  {
+    "hotelId": "udaipur-09",
+    "name": "Lakeside Atelier",
+    "city": "Udaipur",
+    "neighborhood": "Old City Gardens",
+    "category": "Heritage stay",
+    "stars": 5,
+    "guestRating": 4.3,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast",
+      "Pool"
+    ],
+    "photoPath": "/images/stay-08.jpg",
+    "photoAlt": "Representative heritage stay photograph in Udaipur",
+    "a": 12900,
+    "b": 12310
+  },
+  {
+    "hotelId": "udaipur-10",
+    "name": "Aravalli View",
+    "city": "Udaipur",
+    "neighborhood": "Old City",
+    "category": "Luxury resort",
+    "stars": 3,
+    "guestRating": 4.4,
+    "amenities": [
+      "Wi-Fi",
+      "Workspace"
+    ],
+    "photoPath": "/images/stay-02.jpg",
+    "photoAlt": "Representative luxury resort photograph in Udaipur",
+    "a": 15850,
+    "b": 15330
+  },
+  {
+    "hotelId": "udaipur-11",
+    "name": "The Blue Balcony",
+    "city": "Udaipur",
+    "neighborhood": "Old City North",
+    "category": "Budget stay",
+    "stars": 4,
+    "guestRating": 4.5,
+    "amenities": [
+      "Wi-Fi",
+      "Mountain view",
+      "Breakfast"
+    ],
+    "photoPath": "/images/stay-14.jpg",
+    "photoAlt": "Representative budget stay photograph in Udaipur",
+    "a": 6700,
+    "b": 6250
+  },
+  {
+    "hotelId": "udaipur-12",
+    "name": "Udaipur House",
+    "city": "Udaipur",
+    "neighborhood": "Old City East",
+    "category": "Boutique hotel",
+    "stars": 5,
+    "guestRating": 4.6,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast",
+      "Beach access"
+    ],
+    "photoPath": "/images/stay-08.jpg",
+    "photoAlt": "Representative boutique hotel photograph in Udaipur",
+    "a": 9650,
+    "b": 9270
+  },
+  {
+    "hotelId": "udaipur-13",
+    "name": "Gulab Bagh Stay",
+    "city": "Udaipur",
+    "neighborhood": "Old City",
+    "category": "Business hotel",
+    "stars": 3,
+    "guestRating": 4.7,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast"
+    ],
+    "photoPath": "/images/stay-02.jpg",
+    "photoAlt": "Representative business hotel photograph in Udaipur",
+    "a": 11200,
+    "b": 12290
+  },
+  {
+    "hotelId": "udaipur-14",
+    "name": "The Quiet Ghat",
+    "city": "Udaipur",
+    "neighborhood": "Old City Gardens",
+    "category": "Heritage stay",
+    "stars": 4,
+    "guestRating": 4.8,
+    "amenities": [
+      "Wi-Fi",
+      "Pool"
+    ],
+    "photoPath": "/images/stay-14.jpg",
+    "photoAlt": "Representative heritage stay photograph in Udaipur",
+    "a": 14150,
+    "b": 13210
+  },
+  {
+    "hotelId": "udaipur-15",
+    "name": "White City Retreat",
+    "city": "Udaipur",
+    "neighborhood": "Old City Heights",
+    "category": "Luxury resort",
+    "stars": 5,
+    "guestRating": 4.2,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast",
+      "Pool"
+    ],
+    "photoPath": "/images/stay-08.jpg",
+    "photoAlt": "Representative luxury resort photograph in Udaipur",
+    "a": 17100,
+    "b": 16230
+  },
+  {
+    "hotelId": "kochi-01",
+    "name": "Cinnamon Courtyard",
+    "city": "Kochi",
+    "neighborhood": "Fort Kochi",
+    "category": "Budget stay",
+    "stars": 3,
+    "guestRating": 4.2,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast"
+    ],
+    "photoPath": "/images/stay-20.jpg",
+    "photoAlt": "Representative budget stay photograph in Kochi",
+    "a": 4200,
+    "b": 4450
+  },
+  {
+    "hotelId": "kochi-02",
+    "name": "Pepper House",
+    "city": "Kochi",
+    "neighborhood": "Fort Kochi East",
+    "category": "Boutique hotel",
+    "stars": 4,
+    "guestRating": 4.3,
+    "amenities": [
+      "Wi-Fi",
+      "Pool"
+    ],
+    "photoPath": "/images/stay-15.jpg",
+    "photoAlt": "Representative boutique hotel photograph in Kochi",
+    "a": 7150,
+    "b": 7470
+  },
+  {
+    "hotelId": "kochi-03",
+    "name": "The Chinese Net",
+    "city": "Kochi",
+    "neighborhood": "Fort Kochi Central",
+    "category": "Business hotel",
+    "stars": 5,
+    "guestRating": 4.4,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast",
+      "Pool"
+    ],
+    "photoPath": "/images/stay-11.jpg",
+    "photoAlt": "Representative business hotel photograph in Kochi",
+    "a": 10100,
+    "b": 10490
+  },
+  {
+    "hotelId": "kochi-04",
+    "name": "Malabar Rooms",
+    "city": "Kochi",
+    "neighborhood": "Fort Kochi",
+    "category": "Boutique hotel",
+    "stars": 3,
+    "guestRating": 4.5,
+    "amenities": [
+      "Wi-Fi",
+      "Workspace"
+    ],
+    "photoPath": "/images/stay-20.jpg",
+    "photoAlt": "Representative boutique hotel photograph in Kochi",
+    "a": 13050,
+    "b": 11410
+  },
+  {
+    "hotelId": "kochi-05",
+    "name": "Harbour Fig",
+    "city": "Kochi",
+    "neighborhood": "Fort Kochi Heights",
+    "category": "Luxury resort",
+    "stars": 4,
+    "guestRating": 4.6,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast",
+      "Garden"
+    ],
+    "photoPath": "/images/stay-15.jpg",
+    "photoAlt": "Representative luxury resort photograph in Kochi",
+    "a": 14600,
+    "b": 14430
+  },
+  {
+    "hotelId": "kochi-06",
+    "name": "Spice Route Stay",
+    "city": "Kochi",
+    "neighborhood": "Fort Kochi North",
+    "category": "Budget stay",
+    "stars": 5,
+    "guestRating": 4.7,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast",
+      "Beach access"
+    ],
+    "photoPath": "/images/stay-11.jpg",
+    "photoAlt": "Representative budget stay photograph in Kochi",
+    "a": 5450,
+    "b": 5350
+  },
+  {
+    "hotelId": "kochi-07",
+    "name": "Coconut & Coir",
+    "city": "Kochi",
+    "neighborhood": "Fort Kochi",
+    "category": "Boutique hotel",
+    "stars": 3,
+    "guestRating": 4.8,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast"
+    ],
+    "photoPath": "/images/stay-20.jpg",
+    "photoAlt": "Representative boutique hotel photograph in Kochi",
+    "a": 8400,
+    "b": 8370
+  },
+  {
+    "hotelId": "kochi-08",
+    "name": "The Fort Edit",
+    "city": "Kochi",
+    "neighborhood": "Fort Kochi Central",
+    "category": "Business hotel",
+    "stars": 4,
+    "guestRating": 4.2,
+    "amenities": [
+      "Wi-Fi",
+      "Pool"
+    ],
+    "photoPath": "/images/stay-15.jpg",
+    "photoAlt": "Representative business hotel photograph in Kochi",
+    "a": 11350,
+    "b": 11390
+  },
+  {
+    "hotelId": "kochi-09",
+    "name": "Monsoon Veranda",
+    "city": "Kochi",
+    "neighborhood": "Fort Kochi Gardens",
+    "category": "Boutique hotel",
+    "stars": 5,
+    "guestRating": 4.3,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast",
+      "Pool"
+    ],
+    "photoPath": "/images/stay-11.jpg",
+    "photoAlt": "Representative boutique hotel photograph in Kochi",
+    "a": 12900,
+    "b": 12310
+  },
+  {
+    "hotelId": "kochi-10",
+    "name": "Backwater House",
+    "city": "Kochi",
+    "neighborhood": "Fort Kochi",
+    "category": "Luxury resort",
+    "stars": 3,
+    "guestRating": 4.4,
+    "amenities": [
+      "Wi-Fi",
+      "Workspace"
+    ],
+    "photoPath": "/images/stay-20.jpg",
+    "photoAlt": "Representative luxury resort photograph in Kochi",
+    "a": 15850,
+    "b": 15330
+  },
+  {
+    "hotelId": "kochi-11",
+    "name": "Kochi Atelier",
+    "city": "Kochi",
+    "neighborhood": "Fort Kochi North",
+    "category": "Budget stay",
+    "stars": 4,
+    "guestRating": 4.5,
+    "amenities": [
+      "Wi-Fi",
+      "Mountain view",
+      "Breakfast"
+    ],
+    "photoPath": "/images/stay-15.jpg",
+    "photoAlt": "Representative budget stay photograph in Kochi",
+    "a": 6700,
+    "b": 6250
+  },
+  {
+    "hotelId": "kochi-12",
+    "name": "Tamarind Wharf",
+    "city": "Kochi",
+    "neighborhood": "Fort Kochi East",
+    "category": "Boutique hotel",
+    "stars": 5,
+    "guestRating": 4.6,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast",
+      "Beach access"
+    ],
+    "photoPath": "/images/stay-11.jpg",
+    "photoAlt": "Representative boutique hotel photograph in Kochi",
+    "a": 9650,
+    "b": 9270
+  },
+  {
+    "hotelId": "kochi-13",
+    "name": "The Dutch Window",
+    "city": "Kochi",
+    "neighborhood": "Fort Kochi",
+    "category": "Business hotel",
+    "stars": 3,
+    "guestRating": 4.7,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast"
+    ],
+    "photoPath": "/images/stay-20.jpg",
+    "photoAlt": "Representative business hotel photograph in Kochi",
+    "a": 11200,
+    "b": 12290
+  },
+  {
+    "hotelId": "kochi-14",
+    "name": "Kadal Inn",
+    "city": "Kochi",
+    "neighborhood": "Fort Kochi Gardens",
+    "category": "Boutique hotel",
+    "stars": 4,
+    "guestRating": 4.8,
+    "amenities": [
+      "Wi-Fi",
+      "Pool"
+    ],
+    "photoPath": "/images/stay-15.jpg",
+    "photoAlt": "Representative boutique hotel photograph in Kochi",
+    "a": 14150,
+    "b": 13210
+  },
+  {
+    "hotelId": "kochi-15",
+    "name": "The Ferry House",
+    "city": "Kochi",
+    "neighborhood": "Fort Kochi Heights",
+    "category": "Luxury resort",
+    "stars": 5,
+    "guestRating": 4.2,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast",
+      "Pool"
+    ],
+    "photoPath": "/images/stay-11.jpg",
+    "photoAlt": "Representative luxury resort photograph in Kochi",
+    "a": 17100,
+    "b": 16230
+  },
+  {
+    "hotelId": "hyderabad-01",
+    "name": "Monsoon House",
+    "city": "Hyderabad",
+    "neighborhood": "Banjara Hills",
+    "category": "Budget stay",
+    "stars": 3,
+    "guestRating": 4.2,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast"
+    ],
+    "photoPath": "/images/stay-06.jpg",
+    "photoAlt": "Representative budget stay photograph in Hyderabad",
+    "a": 4200,
+    "b": 4450
+  },
+  {
+    "hotelId": "hyderabad-02",
+    "name": "Pearl District Hotel",
+    "city": "Hyderabad",
+    "neighborhood": "Banjara Hills East",
+    "category": "Boutique hotel",
+    "stars": 4,
+    "guestRating": 4.3,
+    "amenities": [
+      "Wi-Fi",
+      "Pool"
+    ],
+    "photoPath": "/images/stay-09.jpg",
+    "photoAlt": "Representative boutique hotel photograph in Hyderabad",
+    "a": 7150,
+    "b": 7470
+  },
+  {
+    "hotelId": "hyderabad-03",
+    "name": "Charminar Suites",
+    "city": "Hyderabad",
+    "neighborhood": "Banjara Hills Central",
+    "category": "Business hotel",
+    "stars": 5,
+    "guestRating": 4.4,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast",
+      "Pool"
+    ],
+    "photoPath": "/images/stay-12.jpg",
+    "photoAlt": "Representative business hotel photograph in Hyderabad",
+    "a": 10100,
+    "b": 10490
+  },
+  {
+    "hotelId": "hyderabad-04",
+    "name": "Deccan House",
+    "city": "Hyderabad",
+    "neighborhood": "Banjara Hills",
+    "category": "Business hotel",
+    "stars": 3,
+    "guestRating": 4.5,
+    "amenities": [
+      "Wi-Fi",
+      "Workspace"
+    ],
+    "photoPath": "/images/stay-06.jpg",
+    "photoAlt": "Representative business hotel photograph in Hyderabad",
+    "a": 13050,
+    "b": 11410
+  },
+  {
+    "hotelId": "hyderabad-05",
+    "name": "The Minar Edit",
+    "city": "Hyderabad",
+    "neighborhood": "Banjara Hills Heights",
+    "category": "Luxury resort",
+    "stars": 4,
+    "guestRating": 4.6,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast",
+      "Garden"
+    ],
+    "photoPath": "/images/stay-09.jpg",
+    "photoAlt": "Representative luxury resort photograph in Hyderabad",
+    "a": 14600,
+    "b": 14430
+  },
+  {
+    "hotelId": "hyderabad-06",
+    "name": "Nizami Courtyard",
+    "city": "Hyderabad",
+    "neighborhood": "Banjara Hills North",
+    "category": "Budget stay",
+    "stars": 5,
+    "guestRating": 4.7,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast",
+      "Beach access"
+    ],
+    "photoPath": "/images/stay-12.jpg",
+    "photoAlt": "Representative budget stay photograph in Hyderabad",
+    "a": 5450,
+    "b": 5350
+  },
+  {
+    "hotelId": "hyderabad-07",
+    "name": "Falaknuma Rooms",
+    "city": "Hyderabad",
+    "neighborhood": "Banjara Hills",
+    "category": "Boutique hotel",
+    "stars": 3,
+    "guestRating": 4.8,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast"
+    ],
+    "photoPath": "/images/stay-06.jpg",
+    "photoAlt": "Representative boutique hotel photograph in Hyderabad",
+    "a": 8400,
+    "b": 8370
+  },
+  {
+    "hotelId": "hyderabad-08",
+    "name": "The Golconda Stay",
+    "city": "Hyderabad",
+    "neighborhood": "Banjara Hills Central",
+    "category": "Business hotel",
+    "stars": 4,
+    "guestRating": 4.2,
+    "amenities": [
+      "Wi-Fi",
+      "Pool"
+    ],
+    "photoPath": "/images/stay-09.jpg",
+    "photoAlt": "Representative business hotel photograph in Hyderabad",
+    "a": 11350,
+    "b": 11390
+  },
+  {
+    "hotelId": "hyderabad-09",
+    "name": "Saffron City Hotel",
+    "city": "Hyderabad",
+    "neighborhood": "Banjara Hills Gardens",
+    "category": "Business hotel",
+    "stars": 5,
+    "guestRating": 4.3,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast",
+      "Pool"
+    ],
+    "photoPath": "/images/stay-12.jpg",
+    "photoAlt": "Representative business hotel photograph in Hyderabad",
+    "a": 12900,
+    "b": 12310
+  },
+  {
+    "hotelId": "hyderabad-10",
+    "name": "Hyderabad Atelier",
+    "city": "Hyderabad",
+    "neighborhood": "Banjara Hills",
+    "category": "Luxury resort",
+    "stars": 3,
+    "guestRating": 4.4,
+    "amenities": [
+      "Wi-Fi",
+      "Workspace"
+    ],
+    "photoPath": "/images/stay-06.jpg",
+    "photoAlt": "Representative luxury resort photograph in Hyderabad",
+    "a": 15850,
+    "b": 15330
+  },
+  {
+    "hotelId": "hyderabad-11",
+    "name": "Musi Riverside",
+    "city": "Hyderabad",
+    "neighborhood": "Banjara Hills North",
+    "category": "Budget stay",
+    "stars": 4,
+    "guestRating": 4.5,
+    "amenities": [
+      "Wi-Fi",
+      "Mountain view",
+      "Breakfast"
+    ],
+    "photoPath": "/images/stay-09.jpg",
+    "photoAlt": "Representative budget stay photograph in Hyderabad",
+    "a": 6700,
+    "b": 6250
+  },
+  {
+    "hotelId": "hyderabad-12",
+    "name": "The Biryani Quarter",
+    "city": "Hyderabad",
+    "neighborhood": "Banjara Hills East",
+    "category": "Boutique hotel",
+    "stars": 5,
+    "guestRating": 4.6,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast",
+      "Beach access"
+    ],
+    "photoPath": "/images/stay-12.jpg",
+    "photoAlt": "Representative boutique hotel photograph in Hyderabad",
+    "a": 9650,
+    "b": 9270
+  },
+  {
+    "hotelId": "hyderabad-13",
+    "name": "Lakeview Residency",
+    "city": "Hyderabad",
+    "neighborhood": "Banjara Hills",
+    "category": "Business hotel",
+    "stars": 3,
+    "guestRating": 4.7,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast"
+    ],
+    "photoPath": "/images/stay-06.jpg",
+    "photoAlt": "Representative business hotel photograph in Hyderabad",
+    "a": 11200,
+    "b": 12290
+  },
+  {
+    "hotelId": "hyderabad-14",
+    "name": "Old City House",
+    "city": "Hyderabad",
+    "neighborhood": "Banjara Hills Gardens",
+    "category": "Business hotel",
+    "stars": 4,
+    "guestRating": 4.8,
+    "amenities": [
+      "Wi-Fi",
+      "Pool"
+    ],
+    "photoPath": "/images/stay-09.jpg",
+    "photoAlt": "Representative business hotel photograph in Hyderabad",
+    "a": 14150,
+    "b": 13210
+  },
+  {
+    "hotelId": "hyderabad-15",
+    "name": "The Deccan Room",
+    "city": "Hyderabad",
+    "neighborhood": "Banjara Hills Heights",
+    "category": "Luxury resort",
+    "stars": 5,
+    "guestRating": 4.2,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast",
+      "Pool"
+    ],
+    "photoPath": "/images/stay-12.jpg",
+    "photoAlt": "Representative luxury resort photograph in Hyderabad",
+    "a": 17100,
+    "b": 16230
+  },
+  {
+    "hotelId": "new-delhi-01",
+    "name": "Amberline Business Hotel",
+    "city": "New Delhi",
+    "neighborhood": "Aerocity",
+    "category": "Budget stay",
+    "stars": 3,
+    "guestRating": 4.2,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast"
+    ],
+    "photoPath": "/images/stay-21.jpg",
+    "photoAlt": "Representative budget stay photograph in New Delhi",
+    "a": 4200,
+    "b": 4450
+  },
+  {
+    "hotelId": "new-delhi-02",
+    "name": "Lutyens House",
+    "city": "New Delhi",
+    "neighborhood": "Aerocity East",
+    "category": "Boutique hotel",
+    "stars": 4,
+    "guestRating": 4.3,
+    "amenities": [
+      "Wi-Fi",
+      "Pool"
+    ],
+    "photoPath": "/images/stay-12.jpg",
+    "photoAlt": "Representative boutique hotel photograph in New Delhi",
+    "a": 7150,
+    "b": 7470
+  },
+  {
+    "hotelId": "new-delhi-03",
+    "name": "The Lodhi Lane",
+    "city": "New Delhi",
+    "neighborhood": "Aerocity Central",
+    "category": "Business hotel",
+    "stars": 5,
+    "guestRating": 4.4,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast",
+      "Pool"
+    ],
+    "photoPath": "/images/stay-01.jpg",
+    "photoAlt": "Representative business hotel photograph in New Delhi",
+    "a": 10100,
+    "b": 10490
+  },
+  {
+    "hotelId": "new-delhi-04",
+    "name": "Capital Courtyard",
+    "city": "New Delhi",
+    "neighborhood": "Aerocity",
+    "category": "Business hotel",
+    "stars": 3,
+    "guestRating": 4.5,
+    "amenities": [
+      "Wi-Fi",
+      "Workspace"
+    ],
+    "photoPath": "/images/stay-21.jpg",
+    "photoAlt": "Representative business hotel photograph in New Delhi",
+    "a": 13050,
+    "b": 11410
+  },
+  {
+    "hotelId": "new-delhi-05",
+    "name": "Qutub View Suites",
+    "city": "New Delhi",
+    "neighborhood": "Aerocity Heights",
+    "category": "Luxury resort",
+    "stars": 4,
+    "guestRating": 4.6,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast",
+      "Garden"
+    ],
+    "photoPath": "/images/stay-12.jpg",
+    "photoAlt": "Representative luxury resort photograph in New Delhi",
+    "a": 14600,
+    "b": 14430
+  },
+  {
+    "hotelId": "new-delhi-06",
+    "name": "The Connaught Edit",
+    "city": "New Delhi",
+    "neighborhood": "Aerocity North",
+    "category": "Budget stay",
+    "stars": 5,
+    "guestRating": 4.7,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast",
+      "Beach access"
+    ],
+    "photoPath": "/images/stay-01.jpg",
+    "photoAlt": "Representative budget stay photograph in New Delhi",
+    "a": 5450,
+    "b": 5350
+  },
+  {
+    "hotelId": "new-delhi-07",
+    "name": "Rosewood Delhi",
+    "city": "New Delhi",
+    "neighborhood": "Aerocity",
+    "category": "Boutique hotel",
+    "stars": 3,
+    "guestRating": 4.8,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast"
+    ],
+    "photoPath": "/images/stay-21.jpg",
+    "photoAlt": "Representative boutique hotel photograph in New Delhi",
+    "a": 8400,
+    "b": 8370
+  },
+  {
+    "hotelId": "new-delhi-08",
+    "name": "Safdarjung Stay",
+    "city": "New Delhi",
+    "neighborhood": "Aerocity Central",
+    "category": "Business hotel",
+    "stars": 4,
+    "guestRating": 4.2,
+    "amenities": [
+      "Wi-Fi",
+      "Pool"
+    ],
+    "photoPath": "/images/stay-12.jpg",
+    "photoAlt": "Representative business hotel photograph in New Delhi",
+    "a": 11350,
+    "b": 11390
+  },
+  {
+    "hotelId": "new-delhi-09",
+    "name": "The Embassy House",
+    "city": "New Delhi",
+    "neighborhood": "Aerocity Gardens",
+    "category": "Business hotel",
+    "stars": 5,
+    "guestRating": 4.3,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast",
+      "Pool"
+    ],
+    "photoPath": "/images/stay-01.jpg",
+    "photoAlt": "Representative business hotel photograph in New Delhi",
+    "a": 12900,
+    "b": 12310
+  },
+  {
+    "hotelId": "new-delhi-10",
+    "name": "Delhi Atelier",
+    "city": "New Delhi",
+    "neighborhood": "Aerocity",
+    "category": "Luxury resort",
+    "stars": 3,
+    "guestRating": 4.4,
+    "amenities": [
+      "Wi-Fi",
+      "Workspace"
+    ],
+    "photoPath": "/images/stay-21.jpg",
+    "photoAlt": "Representative luxury resort photograph in New Delhi",
+    "a": 15850,
+    "b": 15330
+  },
+  {
+    "hotelId": "new-delhi-11",
+    "name": "Mughal Garden Inn",
+    "city": "New Delhi",
+    "neighborhood": "Aerocity North",
+    "category": "Budget stay",
+    "stars": 4,
+    "guestRating": 4.5,
+    "amenities": [
+      "Wi-Fi",
+      "Mountain view",
+      "Breakfast"
+    ],
+    "photoPath": "/images/stay-12.jpg",
+    "photoAlt": "Representative budget stay photograph in New Delhi",
+    "a": 6700,
+    "b": 6250
+  },
+  {
+    "hotelId": "new-delhi-12",
+    "name": "India Gate Rooms",
+    "city": "New Delhi",
+    "neighborhood": "Aerocity East",
+    "category": "Boutique hotel",
+    "stars": 5,
+    "guestRating": 4.6,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast",
+      "Beach access"
+    ],
+    "photoPath": "/images/stay-01.jpg",
+    "photoAlt": "Representative boutique hotel photograph in New Delhi",
+    "a": 9650,
+    "b": 9270
+  },
+  {
+    "hotelId": "new-delhi-13",
+    "name": "The Green Park Hotel",
+    "city": "New Delhi",
+    "neighborhood": "Aerocity",
+    "category": "Business hotel",
+    "stars": 3,
+    "guestRating": 4.7,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast"
+    ],
+    "photoPath": "/images/stay-21.jpg",
+    "photoAlt": "Representative business hotel photograph in New Delhi",
+    "a": 11200,
+    "b": 12290
+  },
+  {
+    "hotelId": "new-delhi-14",
+    "name": "Janpath House",
+    "city": "New Delhi",
+    "neighborhood": "Aerocity Gardens",
+    "category": "Business hotel",
+    "stars": 4,
+    "guestRating": 4.8,
+    "amenities": [
+      "Wi-Fi",
+      "Pool"
+    ],
+    "photoPath": "/images/stay-12.jpg",
+    "photoAlt": "Representative business hotel photograph in New Delhi",
+    "a": 14150,
+    "b": 13210
+  },
+  {
+    "hotelId": "new-delhi-15",
+    "name": "The Capital Room",
+    "city": "New Delhi",
+    "neighborhood": "Aerocity Heights",
+    "category": "Luxury resort",
+    "stars": 5,
+    "guestRating": 4.2,
+    "amenities": [
+      "Wi-Fi",
+      "Breakfast",
+      "Pool"
+    ],
+    "photoPath": "/images/stay-01.jpg",
+    "photoAlt": "Representative luxury resort photograph in New Delhi",
+    "a": 17100,
+    "b": 16230
+  }
+]
